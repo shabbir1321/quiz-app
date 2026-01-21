@@ -1,0 +1,277 @@
+/* PAGE BACKGROUND */
+.subscription-page {
+  background: #fff3ea;
+  padding: 60px 0 80px;
+}
+
+/* MAIN CONTAINER (CRITICAL FOR WIDTH) */
+.subscription-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* TITLE */
+.subscription-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subscription-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* ================= ACADEMY BANNER ================= */
+.academy-banner {
+  background: #fff7ef;
+  border: 2px solid #ffd3b5;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.academy-left {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.academy-icon {
+  font-size: 28px;
+}
+
+.academy-left h4 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.discount {
+  background: #ff4d00;
+  color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  margin-left: 8px;
+}
+
+.academy-left p {
+  margin-top: 6px;
+  color: #555;
+}
+
+.academy-actions button {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.academy-actions .primary {
+  background: #ff4d00;
+  color: white;
+  margin-right: 10px;
+}
+
+.academy-actions .secondary {
+  background: #eee;
+}
+
+/* ================= PLANS ================= */
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 70px;
+}
+
+.plan-card {
+  background: white;
+  border-radius: 22px;
+  padding: 34px 28px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  position: relative;
+}
+
+.plan-icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.plan-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.price span {
+  font-size: 14px;
+  color: #777;
+}
+
+.plan-desc {
+  color: #666;
+  margin: 10px 0 20px;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 26px;
+  text-align: left;
+}
+
+.plan-card li {
+  margin-bottom: 10px;
+}
+
+/* POPULAR */
+.plan-card.popular {
+  border: 2px solid #ff0000;
+  transform: translateY(-10px);
+}
+
+.badge-popular {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ff0000;
+  color: white;
+  font-size: 12px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* SAVE */
+.badge-save {
+  position: absolute;
+  top: -14px;
+  right: 20px;
+  background: #ff0000;
+  color: white;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* BUTTONS */
+.primary-btn {
+  width: 100%;
+  padding: 14px;
+  background: #ff4d00;
+  color: white;
+  border-radius: 14px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dark-btn {
+  width: 100%;
+  padding: 14px;
+  background: #111;
+  color: white;
+  border-radius: 14px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.disabled-btn {
+  width: 100%;
+  padding: 14px;
+  background: #ddd;
+  color: #777;
+  border-radius: 14px;
+  border: none;
+  font-weight: 700;
+  cursor: not-allowed;
+}
+
+/* ================= BENEFITS ================= */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  margin-bottom: 70px;
+}
+
+.benefit-card {
+  background: white;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+}
+
+.benefit-card span {
+  font-size: 26px;
+}
+
+.benefit-card h4 {
+  margin: 10px 0 6px;
+}
+
+.benefit-card p {
+  color: #666;
+}
+
+/* ================= FAQ ================= */
+.faq {
+  background: white;
+  border-radius: 22px;
+  padding: 40px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.05);
+}
+
+.faq h3 {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px 60px;
+}
+
+.faq-grid h4 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.faq-grid p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1000px) {
+  .plans-grid,
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .academy-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

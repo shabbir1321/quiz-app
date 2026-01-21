@@ -1,0 +1,192 @@
+.partners {
+  padding: 80px 20px;
+  background: #fff5ec;
+  text-align: center;
+}
+
+/* Badge above heading */
+.partners-badge {
+  display: inline-block;
+  background: #16a34a;
+  color: white;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 5px;
+}
+
+/* Heading */
+.partners h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 5px;
+ 
+  color: black;
+}
+
+/* Subtitle */
+.partners-subtext {
+  font-size: 20px;
+  color: #555;
+  margin-top: 0px;
+  margin-bottom: 60px;
+}
+
+/* Grid */
+.partners-logos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card */
+.logo-box {
+  background: white;
+  border: 1.5px solid #a7f3d0;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.logo-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Card header */
+.logo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* Icon */
+.icon-box {
+  width: 42px;
+  height: 42px;
+  background: #dcfce7;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+/* Verified badge */
+.verified {
+  background: #16a34a;
+  color: white;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+/* Academy name */
+.logo-box h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* City */
+.city {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+/* Students row */
+.students {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+/* Coupon */
+.coupon {
+  display: inline-block;
+  background: #f3f4f6;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .partners-logos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .partners-logos {
+    grid-template-columns: 1fr;
+    margin-bottom: 40px;
+  }
+}
+.discount-box {
+   max-width: 1150px;
+  margin: 60px auto 0; /* ⬅ center horizontally + spacing */
+  background: linear-gradient(90deg, #ecfdf5, #f0fdfa);
+  border: 1px solid #86efac;
+  border-radius: 16px;
+  padding: 35px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.discount-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.discount-icon {
+  width: 52px;
+  height: 52px;
+  background: #16a34a;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.discount-box h4 {
+  margin: 0;
+  font-size: 18px;
+  color: black
+}
+
+.discount-box p {
+  margin: 4px 0 0;
+  color: #065f46;
+}
+
+.discount-box span {
+  font-weight: 600;
+}
+
+.partner-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.partner-btn:hover {
+  background: #15803d;
+}

@@ -1,0 +1,166 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* Container */
+.signup-container {
+  height: 110vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;   /* Horizontal center */
+  align-items: center;       /* Vertical center */
+  background-color: #fff3e8;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Card */
+.signup-card {
+  background: #ffffff;
+  width: 380px;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Heading */
+.signup-card h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  background-color: white;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1.8rem;
+}
+
+/* Form */
+.signup-form label {
+  display: block;
+  text-align: left;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+  color: #333;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 11px;
+  margin: 0.4rem 0 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+.signup-form input:focus {
+  outline: none;
+  border-color: #ff0000;
+}
+
+/* Forgot password */
+.forgot-password {
+  display: block;
+  text-align: right;
+  font-size: 0.8rem;
+  color: #ff0000;
+  text-decoration: none;
+  margin-bottom: 1.2rem;
+}
+
+/* Primary button */
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff0000;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.primary-btn:hover {
+  background-color: #d60000;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 1.5rem 0;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ccc;
+}
+
+.divider span {
+  margin: 0 0.7rem;
+}
+
+/* Social buttons */
+.social-buttons {
+  display: flex;
+  gap: 1rem;
+  
+}
+
+.social {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: black;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+.social.google {
+  background: #000000;
+  color: #ffffff;
+  border: none;
+}
+
+.social.google:hover {
+  background: #222222;
+}
+
+.social.apple {
+  background: #000000;
+  color: #ffffff;
+  border: none;
+}
+
+.social.apple:hover {
+  background: #222222;
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .signup-card {
+    width: 90%;
+    padding: 1.5rem;
+  }
+}

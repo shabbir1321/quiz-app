@@ -1,0 +1,102 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff3e8; /* Soft peach background like Figma */
+}
+
+/* ===============================
+   MAIN PAGE WRAPPER
+================================ */
+.test-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.test-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 8%;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  color: #ff0000;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ===============================
+   NAV LINKS
+================================ */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-links span {
+  cursor: pointer;
+  color: #555;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+.nav-links span:hover {
+  background: #ffe9df;
+  color: #ff0000;
+}
+
+.nav-links .active {
+  background: #ffe2d6;
+  color: #ff0000;
+  font-weight: 700;
+}
+
+/* ===============================
+   MAIN CONTENT AREA
+   (FIGMA STYLE CENTER COLUMN)
+================================ */
+.test-content {
+  width: 100%;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  padding-top: 3.5rem;       /* space below navbar */
+  padding-bottom: 3rem;
+}
+
+/* Central column wrapper */
+.section-container {
+  width: 100%;
+  max-width: 720px;          /* 🔑 matches Figma */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+}

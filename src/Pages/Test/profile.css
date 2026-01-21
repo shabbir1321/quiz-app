@@ -1,0 +1,174 @@
+/* PAGE */
+.profile-page {
+  width: 100%;
+  max-width: 900px;
+  
+  
+}
+
+/* =========================
+   USER CARD
+========================= */
+.profile-card {
+  display: flex;
+  gap: 24px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 20px;
+  border: 2px solid #ffcfb2; /* ORANGE BORDER */
+  margin-bottom: 32px;
+}
+
+.profile-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  background: #ffe2d6;
+  border-radius: 50%;
+  font-size: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge {
+  margin-top: 10px;
+  background: #ffe9b5;
+  color: #8a6d00;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  
+}
+
+/* RIGHT */
+.profile-right h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.email {
+  color: #666;
+  margin: 6px 0 10px;
+}
+
+.member {
+  font-size: 14px;
+  margin-bottom: 14px;
+  color: #444;
+}
+
+.edit-btn {
+  background: transparent;
+  border: 1px solid #ff0000;
+  color: #ff0000;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* =========================
+   STATISTICS
+========================= */
+.stats-wrapper {
+  margin-bottom: 36px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.stats-section {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 20px;
+  border: 2px solid #ffcfb2; /* ORANGE BORDER */
+}
+
+.stats-section h3 {
+  margin-bottom: 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* STAT CARDS */
+.stat-card {
+  background: #fff5ec;
+  padding: 22px;
+  border-radius: 16px;
+  text-align: center;
+  border: 1.5px solid #ffd7bd;
+}
+
+.stat-card .icon {
+  font-size: 26px;
+}
+
+.stat-card .label {
+  font-size: 14px;
+  color: #666;
+  margin: 8px 0;
+}
+
+.stat-card h2 {
+  margin: 0;
+  color: #ff0000;
+}
+
+/* =========================
+   ACHIEVEMENTS
+========================= */
+.achievements-section {
+  background: #ffffff;
+  margin-top: 25px;
+  padding: 26px;
+  border-radius: 20px;
+  border: 2px solid #ffcfb2; /* ORANGE BORDER */
+}
+
+.achievements-section h3 {
+  margin-bottom: 20px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.achievement-card {
+  background: #fff5ec;
+  border-radius: 16px;
+  padding: 22px;
+  text-align: center;
+  font-weight: 500;
+  border: 1.5px solid #ffd7bd;
+}
+
+.achievement-card .emoji {
+  font-size: 32px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ACTIVE */
+.achievement-card.active {
+  opacity: 1;
+}
+
+/* LOCKED (FIGMA STYLE – SAME CARD, LOWER OPACITY) */
+.achievement-card.locked {
+  opacity: 0.4;
+}

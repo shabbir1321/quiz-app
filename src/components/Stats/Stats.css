@@ -1,0 +1,27 @@
+.stats-sec{
+  padding: 20px 20px;
+  
+}
+.stats-gri{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+}
+.stats-cards{
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 16px;
+  border: 2px solid rgba(248, 200, 178, 0.568);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  flex: 1 1 200px;
+
+}
+.stats-cards h3{
+  font-size: 32px;
+  margin: 0;
+  color: #ff3604;
+}

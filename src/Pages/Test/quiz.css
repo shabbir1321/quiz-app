@@ -1,0 +1,61 @@
+.quiz-card {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 20px;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+.quiz-card h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.option-btn {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  background: #fff7ef;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.option-btn.correct {
+  background: #4caf50;
+  color: #fff;
+  border-color: #4caf50;
+}
+
+.option-btn.wrong {
+  background: #f44336;
+  color: #fff;
+  border-color: #f44336;
+}
+
+.next-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  background: #0d0d1f;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+/* Exam selected option */
+.option-btn.selected {
+  background: #e3f2fd;
+  border-color: #2196f3;
+  color: #0d47a1;
+}
