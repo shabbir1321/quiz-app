@@ -17,9 +17,16 @@ function Signin() {
 
   return (
     <div className="signup-container">
+      <span className="bth"
+      onClick={() => navigate('/')}>
+        ⬅Back
+
+      </span>
       <div className="signup-card">
         {/* Logo */}
-        <div className="logo">🚒</div>
+        <div className="log">
+          🚒
+          </div>
 
         <h2>OPOMAP</h2>
         <p className="subtitle">Sign in to continue your training</p>
