@@ -1,4 +1,4 @@
-import "./NavBar.css";
+import "./navbar.css";
 import { NavLink,useNavigate } from "react-router-dom";
 
 function NavBar({ section, setSection }) {
