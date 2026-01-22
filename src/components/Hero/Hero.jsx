@@ -1,5 +1,5 @@
 import "./Hero.css";
-import { useNavigate } from "react-router-dom";
+import { NavLink,useNavigate }from "react-router-dom";
 
 function Hero() {
   const navigate = useNavigate();
@@ -18,7 +18,7 @@ function Hero() {
       </div>
 
       {/* BADGE */}
-      <div className="badge">
+      <div className="badg">
         🎇 Leading platform for firefighter exams
       </div>
 

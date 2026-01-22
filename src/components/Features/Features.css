@@ -1,6 +1,6 @@
 .features {
   padding: 80px 20px;
-  background-color: #ffffff;
+  background-color: #fff7f7;
   text-align: center;
   
 }
@@ -43,7 +43,7 @@
 
 /* Card */
 .feature-card {
-  background: #fff7f7;
+  background: white;
   border-radius: 16px;
   padding: 28px;
   text-align: left;
@@ -54,7 +54,7 @@
 
 .feature-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.452);
   border: 2px solid rgb(240, 128, 113);
 }
 

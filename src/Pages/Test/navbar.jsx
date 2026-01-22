@@ -5,8 +5,7 @@ function NavBar({ section, setSection }) {
   const navigate = useNavigate();
   return (
     <header className="test-navbar">
-      <div className="logo"
-      onClick={() => navigate('/')}>
+      <div className="logo">
         🚒 <span>OPOMAP</span></div>
 
       <nav className="nav-links">
